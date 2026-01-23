@@ -159,7 +159,10 @@ export default function Home() {
                     className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700"
                     onError={(e) => {
                       (e.target as HTMLImageElement).onerror = null;
-                      (e.target as HTMLImageElement).parentNode!.innerHTML = '<div class="w-full h-full flex items-center justify-center text-white text-6xl font-black">CW</div>';
+                      const parent = (e.target as HTMLImageElement).parentNode;
+                      if (parent) {
+                        (parent as HTMLElement).innerHTML = '<div class="w-full h-full flex items-center justify-center text-white text-6xl font-black">CW</div>';
+                      }
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0a0c10] via-transparent to-transparent opacity-60"></div>
