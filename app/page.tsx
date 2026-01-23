@@ -10,6 +10,14 @@ import {
 // 社交媒体数据（未来可通过脚本更新此数组）
 const SOCIAL_MEDIA_WORKS = [
   {
+    id: 1769180818,
+    platform: 'XiaoHongShu',
+    title: '2026心理咨询师备考技巧',
+    cover: 'http://sns-webpic-qc.xhscdn.com/202601232306/bd903305f44c8d482afb011be0531dcd/spectrum/1040g34o31r55pljh721g5o2ffd609bi7ihiiobo!nd_dft_wgth_jpg_3',
+    link: 'https://www.xiaohongshu.com/discovery/item/6961c72a000000001a032bc2?source=webshare&xhsshare=pc_web&xsec_token=ABNtGJVx3bwXfLDLY8e_oCe11T8XYL_b04ztDK8NoQpCA=&xsec_source=pc_share',
+    views: 'New'
+  },
+  {
     id: 1,
     platform: '小红书',
     title: '从建筑师到产品经理：我的35岁转型之路',
